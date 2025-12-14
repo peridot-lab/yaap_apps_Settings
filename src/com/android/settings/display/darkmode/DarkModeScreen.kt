@@ -126,6 +126,7 @@ abstract class BaseDarkModeScreen(context: Context, val isUiOnly: Boolean) :
                         +DimWallpaperPreference()
                         +DimWallpaperAmountPreference()
                     }
+                +DarkModeBlackThemePreference(context, darkModeStorage)
             }
             +PreferenceCategory(
                 key = "display_category",
