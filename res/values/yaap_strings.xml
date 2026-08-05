@@ -1043,4 +1043,11 @@
     <string name="gs_loading_apps">Loading apps\u2026</string>
     <string name="gs_failed">Failed: %s</string>
     <string name="spoofing_category_summary">Play Integrity, TrickyStore and game spoofing</string>
+    
+    <!-- Obscura -->
+    <string name="obscura_title">Obscura</string>
+    <string name="obscura_summary">App hiding, sandboxing and settings spoofing</string>
+    <string name="obscura_apps_title">App Control</string>
+    <string name="obscura_manage_apps_title">Manage apps</string>
+    <string name="obscura_manage_apps_summary">Configure hiding, sandbox and spoof settings per app</string>
 </resources>
