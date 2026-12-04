@@ -742,10 +742,6 @@
     <!-- Backup Transport selector -->
     <string name="transport_selector_title">Backup Transport</string>
 
-    <!-- Spoofing toggle -->
-    <string name="cert_overlay_title">Spoof certified properties</string>
-    <string name="cert_overlay_summary">Spoof PI certified properties to GMS\nRequires a reboot to apply</string>
-
     <!-- Hide screen capture status -->
     <string name="hide_screen_capture_status_title">Hide screen capture status</string>
     <string name="hide_screen_capture_status_summary">Hide screen capture and screen record status from all applications.</string>
@@ -874,10 +870,6 @@
     <!-- Ltpo features -->
     <string name="ltpo_features_title">Enable LTPO features</string>
     <string name="ltpo_features_summary">Enables device-specific adaptive idle and frame rate features for improving efficiency</string>
-
-    <!-- Keybox Data -->
-    <string name="keybox_data_title">Select keybox XML to spoof</string>
-    <string name="keybox_data_summary">Select keybox XML used for key attestation spoofing for all apps system wide. Click the delete button in order to reset the keybox data values used by the system.</string>
 
     <!-- Charging sounds / vibration -->
     <string name="charging_sounds">Charging sounds</string>
