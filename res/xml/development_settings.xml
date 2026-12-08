@@ -640,7 +640,6 @@
             android:title="@string/block_wallpaper_dimming_title"
             android:summary="@string/block_wallpaper_dimming_summary"
             android:defaultValue="false" />
-
     </PreferenceCategory>
 
     <PreferenceCategory
