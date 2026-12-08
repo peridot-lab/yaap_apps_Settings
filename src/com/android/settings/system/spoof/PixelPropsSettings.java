@@ -24,7 +24,7 @@ import android.provider.Settings;
 import androidx.preference.ListPreference;
 import androidx.preference.SwitchPreferenceCompat;
 
-import com.android.internal.util.custom.PixelDeviceRepository;
+import com.android.internal.util.yaap.PixelDeviceRepository;
 import com.android.settings.R;
 import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.search.BaseSearchIndexProvider;

@@ -31,7 +31,7 @@ import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceScreen;
 
-import com.android.internal.util.custom.PixelDeviceRepository;
+import com.android.internal.util.yaap.PixelDeviceRepository;
 import com.android.settings.R;
 import com.android.settings.SettingsPreferenceFragment;
 

@@ -29,7 +29,7 @@ import android.util.Log;
 
 import androidx.appcompat.app.AlertDialog;
 
-import com.android.internal.util.custom.PixelDeviceRepository;
+import com.android.internal.util.yaap.PixelDeviceRepository;
 import com.android.settings.R;
 
 import org.json.JSONArray;
